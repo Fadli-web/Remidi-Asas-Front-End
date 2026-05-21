@@ -1,5 +1,7 @@
 # Mohammad Faddli - Professional Portfolio Ecosystem    
 
+**Link Vercel : https://remidi-asas-front-end.vercel.app/**
+
 Sebuah platform portofolio modern, responsif, dan berkinerja tinggi yang dibangun menggunakan **Next.js 14+ (App Router)** dan **Tailwind CSS**. Proyek ini dirancang secara khusus untuk merepresentasikan identitas akademis, kompetensi teknis, serta rekam jejak projek dari **Mohammad Faddli**, siswa kelas **XI RPL 6** (Rekayasa Perangkat Lunak).
 
 ---
